@@ -208,9 +208,9 @@ Cambio_14: {
         Los zombies serán reemplazados con las siguientes versiones (no afectados por Looting):
 `,
 descripcion2:`
-    Zombie: dejara caer unas Botas de Diamante con protection VI y Feather Falling V.
+    Zombie: Siempre tendrá fuerza IV, y dejara caer unas Botas de Diamante con protection VI y Feather Falling V.
 
-    Zombie Momificado (Husk): Siempre tendrá un totem, y dejara caer unos Cascos de Diamante con protection VI, Unbreaking V y Respiration V. Si está montando un camello momificado, dejará caer una pluma dorada.
+    Zombie Momificado (Husk): Siempre tendrá un totem y fuerza 200, y dejara caer unos Cascos de Diamante con protection VI, Unbreaking V y Respiration V. Si está montando un camello momificado, dejará caer una pluma dorada.
 
     Zombie Ahogado (Drowned): Siempre estará montando un Nautilo Zombie, tendrá equipado un Tridente con impaling X y channeling, hace daño MASIVO al acercarse, y dejará caer un Pico de Diamante con Unbreaking V y Mending III o Efficiency VI.
 `
