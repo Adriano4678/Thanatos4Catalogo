@@ -165,7 +165,7 @@ Todas las entidades exepto los jugadores tendrán fuerza y velocidad II, aumenta
         imagen: "Img/Thanatos 3/resistencia.png",
 
         descripcion1: `
-Todas las entidades exepto los jugadores tendrán resistencia y regeneración I, aumentará mientas más tiempo pase.
+Todas las entidades exepto los jugadores tendrán resistencia y regeneración II, aumentará mientas más tiempo pase.
 `
 
     },    Cambio_12: {
@@ -246,7 +246,7 @@ El Nether ha sido abierto.
         imagen: "Img/Thanatos 3/magmablock.png",
 
         descripcion1: `
-Los Magma Cubes harán istakill .
+Los Magma Cubes harán instakill .
 `,
 
     },
