@@ -154,7 +154,7 @@ descripcion2:`
         imagen: "Img/Thanatos 3/Fuerza.png",
 
         descripcion1: `
-Todas las entidades exepto los jugadores tendrán fuerza y velocidad II, aumentará mientas más tiempo pase.
+Todas las entidades exepto los jugadores tendrán fuerza y velocidad III, aumentará mientas más tiempo pase.
 `
 
     },
